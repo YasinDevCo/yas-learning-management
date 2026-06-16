@@ -1,0 +1,381 @@
+[
+  {
+    "courseId": "3a9f3d6c-c391-4b1c-9c3d-6c3f3d6c3f3d",
+    "teacherId": "user_7kFh92JkCpQw3N8M5L4xRzVtYs",
+    "teacherName": "جان دو",
+    "title": "مقدمه‌ای بر برنامه‌نویسی",
+    "description": "با این دوره جامع، اصول اولیه برنامه‌نویسی را یاد بگیرید.",
+    "category": "علوم کامپیوتر",
+    "image": "https://images.pexels.com/photos/5905888/pexels-photo-5905888.jpeg",
+    "price": 4999,
+    "level": "مبتدی",
+    "status": "منتشرشده",
+    "enrollments": [
+      { "userId": "user_2ntu96pUCljUV2T9W0AThzjacQB" },
+      { "userId": "user_9xWp45MnKjL8vRt2Hs6BqDcEy" }
+    ],
+    "sections": [
+      {
+        "sectionId": "2f9d1e8b-5a3c-4b7f-9e6d-8c2a1f0b3d5e",
+        "sectionTitle": "شروع کار",
+        "sectionDescription": "اصول اولیه برنامه‌نویسی را یاد بگیرید و محیط توسعه خود را راه‌اندازی کنید.",
+        "chapters": [
+          {
+            "chapterId": "a1b2c3d4-e5f6-g7h8-i9j0-k1l2m3n4o5p6",
+            "type": "Video",
+            "title": "خوش‌آمدگویی به برنامه‌نویسی",
+            "content": "https://example.com/videos/welcome.mp4",
+            "video": "https://example.com/videos/welcome.mp4",
+            "comments": [
+              {
+                "commentId": "1a2b3c4d-5e6f-7g8h-9i0j-1k2l3m4n5o6p",
+                "userId": "emma.wilson@hotmail.com",
+                "text": "مقدمه عالی بود!",
+                "timestamp": "2023-03-10T09:15:00Z"
+              }
+            ]
+          },
+          {
+            "chapterId": "b2c3d4e5-f6g7-h8i9-j0k1-l2m3n4o5p6q7",
+            "type": "Text",
+            "title": "برنامه‌نویسی چیست؟",
+            "content": "برنامه‌نویسی فرآیند ایجاد دستورالعمل‌هایی است که کامپیوتر باید آن‌ها را اجرا کند...",
+            "comments": []
+          },
+          {
+            "chapterId": "c3d4e5f6-g7h8-i9j0-k1l2-m3n4o5p6q7r8",
+            "type": "Quiz",
+            "title": "آزمون اصول برنامه‌نویسی",
+            "content": "۱. متغیر چیست؟\n۲. تفاوت کامپایلر و مفسر چیست؟\n۳. سه زبان برنامه‌نویسی محبوب را نام ببرید.",
+            "comments": []
+          }
+        ]
+      },
+      {
+        "sectionId": "3g0e2f9c-6d4e-5a7f-8b9g-1h2i3j4k5l6m",
+        "sectionTitle": "مفاهیم پایه برنامه‌نویسی",
+        "sectionDescription": "مفاهیم اساسی برنامه‌نویسی و انواع داده را بررسی کنید.",
+        "chapters": [
+          {
+            "chapterId": "d4e5f6g7-h8i9-j0k1-l2m3-n4o5p6q7r8s9",
+            "type": "Video",
+            "title": "متغیرها و انواع داده",
+            "content": "https://example.com/videos/variables-data-types.mp4",
+            "video": "https://example.com/videos/variables-data-types.mp4",
+            "comments": []
+          },
+          {
+            "chapterId": "e5f6g7h8-i9j0-k1l2-m3n4-o5p6q7r8s9t0",
+            "type": "Text",
+            "title": "ساختارهای کنترلی",
+            "content": "ساختارهای کنترلی عناصر اساسی در برنامه‌نویسی هستند که به شما امکان کنترل جریان برنامه را می‌دهند...",
+            "comments": []
+          },
+          {
+            "chapterId": "f6g7h8i9-j0k1-l2m3-n4o5-p6q7r8s9t0u1",
+            "type": "Quiz",
+            "title": "آزمون ساختارهای کنترلی",
+            "content": "۱. دستور if-else چیست؟\n۲. هدف حلقه چیست؟\n۳. دستور switch چیست؟",
+            "comments": []
+          }
+        ]
+      },
+      {
+        "sectionId": "4h1f3g0d-7e5f-6b8g-9c0h-2i3j4k5l6m7n",
+        "sectionTitle": "توابع و ماژول‌ها",
+        "sectionDescription": "یاد بگیرید چگونه با استفاده از توابع و ماژول‌ها کد خود را سازماندهی کنید.",
+        "chapters": [
+          {
+            "chapterId": "g7h8i9j0-k1l2-m3n4-o5p6-q7r8s9t0u1v2",
+            "type": "Video",
+            "title": "مقدمه‌ای بر توابع",
+            "content": "https://example.com/videos/intro-to-functions.mp4",
+            "video": "https://example.com/videos/intro-to-functions.mp4",
+            "comments": []
+          },
+          {
+            "chapterId": "h8i9j0k1-l2m3-n4o5-p6q7-r8s9t0u1v2w3",
+            "type": "Text",
+            "title": "ایجاد و استفاده از ماژول‌ها",
+            "content": "ماژول‌ها راهی برای سازماندهی و استفاده مجدد از کد در بخش‌های مختلف برنامه هستند...",
+            "comments": []
+          },
+          {
+            "chapterId": "i9j0k1l2-m3n4-o5p6-q7r8-s9t0u1v2w3x4",
+            "type": "Quiz",
+            "title": "آزمون توابع و ماژول‌ها",
+            "content": "۱. تفاوت تابع و متد چیست؟\n۲. چگونه در پایتون یک ماژول را وارد می‌کنید؟\n۳. هدف دستور return در تابع چیست؟",
+            "comments": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "courseId": "8b4f7d9c-4b1c-4b1c-8b4f-7d9c8b4f7d9c",
+    "teacherId": "user_4mNj68RtPvXw2Ky9Qc7HbSdAf",
+    "teacherName": "آلیس جانسون",
+    "title": "یادگیری ماشین پیشرفته",
+    "description": "عمیقاً به الگوریتم‌ها و تکنیک‌های یادگیری ماشین بپردازید.",
+    "category": "هوش مصنوعی",
+    "image": "https://images.pexels.com/photos/6303596/pexels-photo-6303596.jpeg",
+    "price": 9999,
+    "level": "پیشرفته",
+    "status": "منتشرشده",
+    "enrollments": [
+      { "userId": "user_2ntu96pUCljUV2T9W0AThzjacQB" },
+      { "userId": "user_5vBn23WsLkMp7Jh4Gt8FxYcRz" }
+    ],
+    "sections": [
+      {
+        "sectionId": "1a7b3c5d-9e2f-4g6h-8i0j-2k4l6m8n0p1q",
+        "sectionTitle": "شبکه‌های عصبی",
+        "sectionDescription": "درباره شبکه‌های عصبی و کاربردهای آن‌ها یاد بگیرید.",
+        "chapters": [
+          {
+            "chapterId": "c3d4e5f6-g7h8-i9j0-k1l2-m3n4o5p6q7r8",
+            "type": "Video",
+            "title": "مقدمه‌ای بر شبکه‌های عصبی",
+            "content": "https://example.com/videos/neural-networks-intro.mp4",
+            "videoLength": 1200,
+            "comments": [],
+            "videoUrl": "https://example.com/videos/neural-networks-intro.mp4",
+            "videoUniqueId": "vid_004",
+            "videoType": "hls"
+          },
+          {
+            "chapterId": "d4e5f6g7-h8i9-j0k1-l2m3-n4o5p6q7r8s9",
+            "type": "Quiz",
+            "title": "آزمون شبکه‌های عصبی",
+            "content": "۱. نورون چیست؟\n۲. پس‌انتشار (backpropagation) را توضیح دهید.\n۳. تابع فعال‌سازی چیست؟",
+            "comments": []
+          },
+          {
+            "chapterId": "e5f6g7h8-i9j0-k1l2-m3n4-o5p6q7r8s9t0",
+            "type": "Text",
+            "title": "انواع شبکه‌های عصبی",
+            "content": "انواع مختلفی از شبکه‌های عصبی وجود دارد که هر کدام برای وظایف خاصی طراحی شده‌اند...",
+            "comments": []
+          }
+        ]
+      },
+      {
+        "sectionId": "2b8c4d6e-0f3g-5h7i-9j1k-3l5m7n9p1q3r",
+        "sectionTitle": "یادگیری عمیق",
+        "sectionDescription": "تکنیک‌ها و معماری‌های پیشرفته یادگیری عمیق را بررسی کنید.",
+        "chapters": [
+          {
+            "chapterId": "f6g7h8i9-j0k1-l2m3-n4o5-p6q7r8s9t0u1",
+            "type": "Video",
+            "title": "شبکه‌های عصبی کانولوشنی",
+            "content": "https://example.com/videos/cnn-explained.mp4",
+            "videoLength": 1500,
+            "comments": [],
+            "videoUrl": "https://example.com/videos/cnn-explained.mp4",
+            "videoUniqueId": "vid_005",
+            "videoType": "dash"
+          },
+          {
+            "chapterId": "g7h8i9j0-k1l2-m3n4-o5p6-q7r8s9t0u1v2",
+            "type": "Text",
+            "title": "شبکه‌های عصبی بازگشتی",
+            "content": "شبکه‌های عصبی بازگشتی (RNN) دسته‌ای از شبکه‌های عصبی هستند که برای کار با داده‌های ترتیبی طراحی شده‌اند...",
+            "comments": []
+          },
+          {
+            "chapterId": "h8i9j0k1-l2m3-n4o5-p6q7-r8s9t0u1v2w3",
+            "type": "Quiz",
+            "title": "آزمون معماری‌های یادگیری عمیق",
+            "content": "۱. مزیت اصلی شبکه‌های کانولوشنی چیست؟\n۲. مشکل گرادیان محو شونده در RNNها را توضیح دهید.\n۳. یادگیری انتقالی چیست؟",
+            "comments": []
+          }
+        ]
+      },
+      {
+        "sectionId": "3c9d5e7f-1g4h-6i8j-0k2l-4m6n8p0q2r4s",
+        "sectionTitle": "الگوریتم‌های پیشرفته یادگیری ماشین",
+        "sectionDescription": "الگوریتم‌های پیشرفته یادگیری ماشین و پیاده‌سازی آن‌ها را مطالعه کنید.",
+        "chapters": [
+          {
+            "chapterId": "i9j0k1l2-m3n4-o5p6-q7r8-s9t0u1v2w3x4",
+            "type": "Video",
+            "title": "شبکه‌های مولد تخاصمی",
+            "content": "https://example.com/videos/gan-explained.mp4",
+            "videoLength": 1800,
+            "comments": [],
+            "videoUrl": "https://example.com/videos/gan-explained.mp4",
+            "videoUniqueId": "vid_006",
+            "videoType": "mp4"
+          },
+          {
+            "chapterId": "j0k1l2m3-n4o5-p6q7-r8s9-t0u1v2w3x4y5",
+            "type": "Text",
+            "title": "یادگیری تقویتی",
+            "content": "یادگیری تقویتی نوعی از یادگیری ماشین است که در آن یک عامل با تعامل با محیط، تصمیم‌گیری را یاد می‌گیرد...",
+            "comments": []
+          },
+          {
+            "chapterId": "k1l2m3n4-o5p6-q7r8-s9t0-u1v2w3x4y5z6",
+            "type": "Quiz",
+            "title": "آزمون الگوریتم‌های پیشرفته یادگیری ماشین",
+            "content": "۱. اجزای یک شبکه مولد تخاصمی چیست؟\n۲. تفاوت Q-learning و گرادیان سیاست را توضیح دهید.\n۳. هدف تمایزدهنده (discriminator) در GAN چیست؟",
+            "comments": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "courseId": "c5d6e7f8-g9h0-i1j2-k3l4-m5n6o7p8q9r0",
+    "teacherId": "user_7kFh92JkCpQw3N8M5L4xRzVtYs",
+    "teacherName": "جان دو",
+    "title": "مبانی توسعه وب",
+    "description": "اصول HTML، CSS و JavaScript را یاد بگیرید تا وب‌سایت‌های مدرن بسازید.",
+    "category": "توسعه وب",
+    "image": "https://images.pexels.com/photos/6001397/pexels-photo-6001397.jpeg",
+    "price": 7999,
+    "level": "مبتدی",
+    "status": "منتشرشده",
+    "enrollments": [
+      { "userId": "user_6tHm89QwNpKj3Fx5Vy2RdLcBs" },
+      { "userId": "user_9xWp45MnKjL8vRt2Hs6BqDcEy" }
+    ],
+    "sections": [
+      {
+        "sectionId": "3e5f7g9h-1i3j-5k7l-9m1n-3o5p7q9r1s3t",
+        "sectionTitle": "مبانی HTML",
+        "sectionDescription": "اصول اولیه HTML را یاد بگیرید.",
+        "chapters": [
+          {
+            "chapterId": "e5f6g7h8-i9j0-k1l2-m3n4-o5p6q7r8s9t0",
+            "type": "Video",
+            "title": "مقدمه‌ای بر HTML",
+            "content": "https://example.com/videos/intro-to-html.mp4",
+            "video": "https://example.com/videos/intro-to-html.mp4",
+            "comments": []
+          },
+          {
+            "chapterId": "f6g7h8i9-j0k1-l2m3-n4o5-p6q7r8s9t0u1",
+            "type": "Quiz",
+            "title": "آزمون تگ‌های HTML",
+            "content": "۱. HTML مخفف چیست؟\n۲. سه تگ پایه HTML را نام ببرید.\n۳. هدف تگ <head> چیست؟",
+            "comments": []
+          },
+          {
+            "chapterId": "g7h8i9j0-k1l2-m3n4-o5p6-q7r8s9t0u1v2",
+            "type": "Text",
+            "title": "فرم‌ها و عناصر ورودی در HTML",
+            "content": "فرم‌های HTML برای جمع‌آوری ورودی کاربر استفاده می‌شوند. انواع مختلف ورودی و عناصر فرم را یاد بگیرید...",
+            "comments": []
+          }
+        ]
+      },
+      {
+        "sectionId": "4f6g8h0i-2j4k-6l8m-0n2p-4q6r8s0t2u4v",
+        "sectionTitle": "استایل‌دهی با CSS",
+        "sectionDescription": "یاد بگیرید چگونه با CSS به HTML خود استایل بدهید.",
+        "chapters": [
+          {
+            "chapterId": "h8i9j0k1-l2m3-n4o5-p6q7-r8s9t0u1v2w3",
+            "type": "Video",
+            "title": "مبانی CSS",
+            "content": "https://example.com/videos/css-basics.mp4",
+            "video": "https://example.com/videos/css-basics.mp4",
+            "comments": []
+          },
+          {
+            "chapterId": "i9j0k1l2-m3n4-o5p6-q7r8-s9t0u1v2w3x4",
+            "type": "Text",
+            "title": "تکنیک‌های چیدمان CSS",
+            "content": "تکنیک‌های مختلف چیدمان CSS از جمله Flexbox و Grid را یاد بگیرید...",
+            "comments": []
+          },
+          {
+            "chapterId": "j0k1l2m3-n4o5-p6q7-r8s9-t0u1v2w3x4y5",
+            "type": "Quiz",
+            "title": "آزمون استایل‌دهی CSS",
+            "content": "۱. مدل جعبه (box model) در CSS چیست؟\n۲. تفاوت عناصر inline و block را توضیح دهید.\n۳. چگونه یک عنصر را با Flexbox در مرکز افقی و عمودی قرار می‌دهید؟",
+            "comments": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "courseId": "d4e5f6g7-h8i9-j0k1-l2m3-n4o5p6q7r8s9",
+    "teacherId": "user_3rTg67LmZnXc4Vb8Wd0JyUhEq",
+    "teacherName": "مایکل براون",
+    "title": "مبانی علم داده",
+    "description": "اصول علم داده شامل آمار، تجسم داده و یادگیری ماشین را یاد بگیرید.",
+    "category": "علم داده",
+    "image": "https://images.pexels.com/photos/4491461/pexels-photo-4491461.jpeg",
+    "price": 8999,
+    "level": "متوسط",
+    "status": "منتشرشده",
+    "enrollments": [
+      { "userId": "user_6tHm89QwNpKj3Fx5Vy2RdLcBs" },
+      { "userId": "user_9xWp45MnKjL8vRt2Hs6BqDcEy" }
+    ],
+    "sections": [
+      {
+        "sectionId": "4u6v8w0x-2y4z-6a8b-0c2d-4e6f8g0h2i4j",
+        "sectionTitle": "مقدمه‌ای بر علم داده",
+        "sectionDescription": "اصول علم داده و کاربردهای آن را یاد بگیرید.",
+        "chapters": [
+          {
+            "chapterId": "g7h8i9j0-k1l2-m3n4-o5p6-q7r8s9t0u1v2",
+            "type": "Video",
+            "title": "علم داده چیست؟",
+            "content": "https://example.com/videos/what-is-data-science.mp4",
+            "video": "https://example.com/videos/what-is-data-science.mp4",
+            "comments": []
+          },
+          {
+            "chapterId": "h8i9j0k1-l2m3-n4o5-p6q7-r8s9t0u1v2w3",
+            "type": "Quiz",
+            "title": "آزمون مبانی علم داده",
+            "content": "۱. علم داده را تعریف کنید.\n۲. اجزای اصلی علم داده چیست؟\n۳. یادگیری ماشین چگونه به علم داده مربوط می‌شود؟",
+            "comments": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "courseId": "e5f6g7h8-i9j0-k1l2-m3n4-o5p6q7r8s9t0",
+    "teacherId": "user_7kFh92JkCpQw3N8M5L4xRzVtYs",
+    "teacherName": "جان دو",
+    "title": "توسعه اپلیکیشن موبایل با React Native",
+    "description": "با React Native و JavaScript اپلیکیشن‌های موبایل کراس‌پلتفرم بسازید.",
+    "category": "توسعه موبایل",
+    "image": "https://images.pexels.com/photos/1181244/pexels-photo-1181244.jpeg",
+    "price": 12999,
+    "level": "پیشرفته",
+    "status": "منتشرشده",
+    "enrollments": [{ "userId": "user_6tHm89QwNpKj3Fx5Vy2RdLcBs" }],
+    "sections": [
+      {
+        "sectionId": "5k7l9m1n-3o5p-7q9r-1s3t-5u7v9w1x3y5z",
+        "sectionTitle": "شروع کار با React Native",
+        "sectionDescription": "مبانی توسعه با React Native را یاد بگیرید.",
+        "chapters": [
+          {
+            "chapterId": "i9j0k1l2-m3n4-o5p6-q7r8-s9t0u1v2w3x4",
+            "type": "Video",
+            "title": "راه‌اندازی محیط توسعه",
+            "content": "https://example.com/videos/react-native-setup.mp4",
+            "video": "https://example.com/videos/react-native-setup.mp4",
+            "comments": []
+          },
+          {
+            "chapterId": "j0k1l2m3-n4o5-p6q7-r8s9-t0u1v2w3x4y5",
+            "type": "Text",
+            "title": "مبانی React Native",
+            "content": "درباره توابع، اشیاء و سایر مفاهیم اصلی در JavaScript یاد بگیرید...",
+            "comments": []
+          }
+        ]
+      }
+    ]
+  }
+]

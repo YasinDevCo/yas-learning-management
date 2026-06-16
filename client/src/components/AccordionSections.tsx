@@ -1,0 +1,44 @@
+import { FileText } from "lucide-react";
+import {
+  Accordion,
+  AccordionContent,
+  AccordionItem,
+  AccordionTrigger,
+} from "./ui/accordion";
+
+const AccordionSections = ({ sections }: AccordionSectionsProps) => {
+  return (
+    <div>
+      <Accordion type="multiple" className="w-full">
+        {sections?.map((section) => (
+          <AccordionItem
+            key={section.sectionId}
+            value={section.sectionTitle}
+            className="border-x border-b border-gray-600 overflow-hidden first:border-t first:rounded-t-lg last:rounded-b-lg"
+          >
+            <AccordionTrigger className="hover:bg-gray-700/50 bg-customgreys-primarybg/50 px-4 py-3">
+              <h5 className="text-gray-400 font-medium ">
+                {section.sectionTitle}
+              </h5>
+            </AccordionTrigger>
+            <AccordionContent className="bg-customgreys-secondarybg/50 px-4 py-4">
+              <ul>
+                {section.chapters?.map((chap) => (
+                  <li
+                    className="flex items-center text-gray-400/90 py-1"
+                    key={chap.chapterId}
+                  >
+                    {<FileText className="mr-2 w-4 h-4" />}
+                    <span className="text-sm">{chap.title}</span>
+                  </li>
+                ))}
+              </ul>
+            </AccordionContent>
+          </AccordionItem>
+        ))}
+      </Accordion>
+    </div>
+  );
+};
+
+export default AccordionSections;
