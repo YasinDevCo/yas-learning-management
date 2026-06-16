@@ -3,11 +3,11 @@
   "version": "1.0.0",
   "main": "index.js",
   "scripts": {
-    "build": "rimraf dist && npx tsc && cpx \"src/seed/data/**/*\" dist/seed/data",
+    "build": "rm -rf dist && tsc && mkdir -p dist/seed/data && cp -r src/seed/data/* dist/seed/data/ 2>/dev/null || true",
     "start": "node dist/index.js",
     "dev": "concurrently \"npx tsc -w\" \"nodemon --exec ts-node src/index.ts\"",
     "seed": "ts-node src/seed/seedMongo.ts",
-    "clean": "rimraf dist"
+    "clean": "rm -rf dist"
   },
   "keywords": [],
   "author": "YasinDevCo",
@@ -26,7 +26,6 @@
     "morgan": "^1.10.0",
     "multer": "^1.4.5-lts.1",
     "pluralize": "^8.0.0",
-    "rimraf": "^6.1.2",
     "stripe": "^17.7.0",
     "uuid": "^11.0.3"
   },
